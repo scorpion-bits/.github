@@ -1,8 +1,9 @@
-# Scorpion Bits!
 
 <p align="center">
-  <img src="./logo.png" alt="Scorpion Bits Logo" width="200"/>
+  <img src="./logo.png" alt="Scorpion Bits Logo" width="500"/>
 </p>
+
+# Scorpion Bits!
 
 > **"Transformando ideias em experiências jogáveis."** 👾
 
