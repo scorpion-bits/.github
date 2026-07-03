@@ -38,6 +38,6 @@ Atualmente, estamos trabalhando duro para dar vida aos nossos primeiros protóti
 
 Você pode acompanhar o nosso processo de desenvolvimento, bastidores e novidades através dos nossos canais:
 
-[![Website](https://img.shields.io/badge/Website-Scorpion_Bits-blue?style=for-the-badge&logo=google-chrome&logoColor=white)](https://scorpionbits.github.io)
+[![Website](https://img.shields.io/badge/Website-Scorpion_Bits-blue?style=for-the-badge&logo=google-chrome&logoColor=white)](https://scorpion-bits.github.io)
 [![Itch.io](https://img.shields.io/badge/Itch.io-ScorpionBits-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white)](#)
 [![Instagram](https://img.shields.io/badge/Instagram-@ScorpionBits-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](#)
