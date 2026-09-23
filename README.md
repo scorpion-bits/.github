@@ -25,9 +25,7 @@ Atualmente, estamos trabalhando duro para dar vida aos nossos primeiros protóti
 
 ## A Equipe
 
-* **Gabriela Moura Pereira**    | [@bagimoura](https://github.com/bagimoura)
 * **Thales Hajes Miguel**       | [@thalesmiguelhajes](https://github.com/thalesmiguelhajes)
-* **Ana Laura Maekawa**         | [@maekawa1315](https://github.com/maekawa1315)
 * **Giovane Henrique Sotratto** | [@gisotra](https://github.com/gisotra)
 * **Milan Bahrami**             | [@neverevis](https://github.com/neverevis)
 * **Christian Amancio**         | [@gidessu](https://github.com/gidessu)
