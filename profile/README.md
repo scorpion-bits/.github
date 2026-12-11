@@ -1,10 +1,5 @@
 <p align="center">
   <a href="https://scorpionbits.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/scorpion-bits/.github/main/profile/assets/banner-pt-dark.png">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/scorpion-bits/.github/main/profile/assets/banner-pt-light.png">
-      <img alt="ScorpionBits: estúdio que cria jogos e ensina a criar jogos" src="https://raw.githubusercontent.com/scorpion-bits/.github/main/profile/assets/banner-pt-dark.png" width="100%">
-    </picture>
   </a>
 </p>
 
